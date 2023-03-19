@@ -47,6 +47,8 @@
 
 ## Keybinds/Commands
 
+### Whitelisted Commands
+
 **These commands may be bound to any number of keys, but must be bound directly, not as part of an alias or with other commands on the same key:**
 * `+attack2`
 * `+attack`
@@ -91,7 +93,6 @@
 * `Vote [Yes/No]`
 
 **These cvars can be modified, and may be bound to keys and combined in aliases, including key-toggling and cycling scripts:**
-* `cc_anything_else_we_forgot_kappa`
 * `cc_linger_time`
 * `cc_predisplay_time`
 * `cl_cmdrate`
@@ -105,16 +106,15 @@
 * `cl_updaterate`
 * `cl_viewmodelfovsurvivor` (on game versions that support it)
 * `closecaption`
-* `con_fiter*`
+* `con_filter*`
 * `demo_*`
 * `engine_no_focus_sleep`
 * `fov_desired` (on game versions that support it)
 * `fps_max`
-* `m_ commands`
+* `m_*`
 * `name`
 * `net_graph`
 * `sensitivity`
-* `snd_STUFFTOBEFOUND`
 * `snd_mixahead`
 * `snd_musicvolume`
 * `volume`
@@ -123,7 +123,11 @@
 **A note on cl_fullupdate:**
 * There currently exists a bug in the game (only confirmed to exist on the newest patch as of November 2022, and possibly 2.2.0.3) where FPS will suddenly drop drastically, sounds will stop playing, and the game will eventually crash given enough time. This was previously bypassed/fixed by recording a demo (which triggers a "full update"), but now that demo recording is required to be uninterrupted for the entire duration of the run, this "fix" is no longer usable. As a result, we have removed cheat protection from cl_fullupdate in SST v0.5. **You are ONLY permitted to use the command if you are experiencing this bug; people found to be using the command for any other reason, whether it be intentional, accidental, or otherwise - are subject to having their run get rejected at the discretion of the mod team.** An example of this bug can be found HERE (link a video or clip ideally).
 
-**All other commands should be assumed to be *banned*. For the avoidance of doubt, using these commands, or changing them from default/game-controlled values is sure to get your run rejected:**
+**All other commands should be assumed to be *banned*. 
+
+### Blacklisted Commands
+
+**Using these commands, or changing them from default/game-controlled values will result in your run being rejected:**
 * `sv_cheats`, or any command/variable/game state requiring `sv_cheats`
 * `developer`
 * `z_difficulty`
@@ -144,7 +148,7 @@
 
 **This banned list is not exhaustive, only the *whitelisted* commands above are allowed.**
 
-**If you feel something is missing from the whitelist, or wish to seek clarification, please contact a moderator through the Discord server.**
+**If you feel something is missing from the blacklist or whitelist, or wish to seek clarification, please contact a moderator through the [Discord server](https://discord.gg/JAUCEJmm2H).**
 
 **Attempts to abuse any potential loopholes in this white/blacklist (or the rest of the rules in general) will be dealt with at the discretion of the mod team.**
 
