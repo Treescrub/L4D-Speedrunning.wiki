@@ -23,6 +23,9 @@
 * It is highly advised that you install [SST](https://mikes.software/sst/) to make demo recording easier.
 * If you need to go to the main menu or run the `map` command at any point during a multi-campaign run, you need SST in order for the run to be valid.
 
+### MOST USE OF THE DEVELOPER CONSOLE IS BANNED
+* See more detailed info in the **Keybinds/Commands** section below.
+
 ### ADDONS AND MODS ARE BANNED
 * This DOES INCLUDE **ANY** kind of textures, reskins, changes to audio, **autojump (autobhop) scripts**, null movement/null cancelling scripts, macros, etc. 
 * This DOES NOT INCLUDE configs, or external custom crosshairs (RTSS, HudSight, mike's xhair program, etc.). 
@@ -146,7 +149,7 @@
 
 **This banned list is not exhaustive, only the *whitelisted* commands above are allowed.**
 
-**If you feel something is missing from the blacklist or whitelist, or wish to seek clarification, please contact a moderator through the [Discord server](https://discord.gg/JAUCEJmm2H).**
+**If you feel something is missing from the whitelist, or wish to seek clarification, please contact a moderator through the [Discord server](https://discord.gg/JAUCEJmm2H).**
 
 **Attempts to abuse any potential loopholes in this white/blacklist (or the rest of the rules in general) will be dealt with at the discretion of the mod team.**
 
