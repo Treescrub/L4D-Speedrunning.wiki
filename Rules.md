@@ -1,4 +1,4 @@
-## For any questions please ask in the [Discord server](https://discord.gg/JAUCEJmm2H)
+## If you have any questions about the rules, please ask in the [Discord server](https://discord.gg/JAUCEJmm2H)
 
 ## Submission/Proof Requirements
 ### ALL RUNS require proof in the form of demo files AND suitable video with game audio
