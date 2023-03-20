@@ -128,6 +128,8 @@
 
 ### Blacklisted Commands
 
+While only the *whitelisted* commands above are allowed to be used, for clarity, the following list contains common commands that are **NOT** allowed to be used. This list is not exhaustive.
+
 **Using these commands, or changing them from default/game-controlled values WILL RESULT IN YOUR RUN BEING REJECTED:**
 * `sv_cheats`, or any command/variable/game state requiring `sv_cheats`
 * `developer`
@@ -146,8 +148,6 @@
 * `nb_*`
 * `nav_*`
 * `script*`
-
-**This banned list is not exhaustive, only the *whitelisted* commands above are allowed.**
 
 **If you feel something is missing from the whitelist, or wish to seek clarification, please contact a moderator through the [Discord server](https://discord.gg/JAUCEJmm2H).**
 
